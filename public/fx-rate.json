@@ -4,7 +4,7 @@
   "apiUrl": "https://api.frankfurter.dev/v2/rate/USD/JPY",
   "base": "USD",
   "quote": "JPY",
-  "rate": 162.33,
+  "rate": 162.69,
   "rateDate": "2026-12-29",
-  "fetchedAt": "2026-12-29T01:58:42.639Z"
+  "fetchedAt": "2026-12-29T23:45:51.196Z"
 }
